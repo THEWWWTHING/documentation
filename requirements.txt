@@ -1,4 +1,4 @@
-docutils==0.16.0  # Compatibility with sphinx-tabs 3.2.0.
+docutils==0.23.1  # Compatibility with sphinx-tabs 3.2.0.
 libsass==0.18.0
 pygments~=2.6.1
 pygments-csv-lexer~=0.1
